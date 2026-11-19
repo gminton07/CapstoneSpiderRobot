@@ -7,7 +7,7 @@
   <arg name="use_mock_hardware" default="false"/>
   <arg name="model" default="$(find-pkg-share spider_capstone_description)/urdf/spider_v2.urdf.xacro"/>
   <arg name="world" default=""/>
-  <arg name="entity_name" default="Project1"/>
+  <arg name="entity_name" default="spider"/>
   <arg name="x" default="0.0"/>
   <arg name="y" default="0.0"/>
   <arg name="z" default="0.0"/>
@@ -27,11 +27,13 @@
       value="$(command 'xacro $(var model) use_mock_hardware:=$(var use_mock_hardware)')"/>
   </node>
 
+  <!--
   <node
     pkg="joint_state_publisher_gui"
     exec="joint_state_publisher_gui"
     namespace="$(var entity_name)"
     output="screen"/>
+  -->
 
   <include file="$(find-pkg-share ros_gz_sim)/launch/gz_spawn_model.launch.py">
     <arg name="world" value="$(var world)"/>

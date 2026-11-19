@@ -1,4 +1,3 @@
----
 - ros_topic_name: "/spider/joint_states"
   ros_type_name: "sensor_msgs/msg/JointState"
   gz_topic_name: "/world/empty/model/spider/joint_state"
@@ -10,3 +9,4 @@
   gz_topic_name: "/clock"
   gz_type_name: "gz.msgs.Clock"
   direction: GZ_TO_ROS
+  qos_profile: CLOCK
