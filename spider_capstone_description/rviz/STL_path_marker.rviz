@@ -4,9 +4,11 @@ Panels:
     Name: Displays
     Property Tree Widget:
       Expanded:
+        - /RobotModel1
+        - /RobotModel1/Description Topic1
         - /MarkerArray1
-      Splitter Ratio: 0.5
-    Tree Height: 199
+      Splitter Ratio: 0.49670329689979553
+    Tree Height: 208
   - Class: rviz_common/Views
     Expanded:
       - /Current View1
@@ -43,7 +45,7 @@ Visualization Manager:
         Durability Policy: Volatile
         History Policy: Keep Last
         Reliability Policy: Reliable
-        Value: /robot_description
+        Value: /spider/robot_description
       Enabled: true
       Links:
         All Links Enabled: true
@@ -65,37 +67,7 @@ Visualization Manager:
           Alpha: 1
           Show Axes: false
           Show Trail: false
-        bl_EndEffector:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        bl_Link1Lower:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        bl_Link1Upper:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        bl_Link2Left:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        bl_Link2Right:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        bl_Link3Left:
-          Alpha: 1
-          Show Axes: false
-          Show Trail: false
-          Value: true
-        bl_Link3Right:
+        bl_claw_tip:
           Alpha: 1
           Show Axes: false
           Show Trail: false
@@ -105,37 +77,67 @@ Visualization Manager:
           Show Axes: false
           Show Trail: false
           Value: true
-        br_EndEffector:
+        bl_link_1:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        br_Link1Lower:
+        bl_link_2:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        br_Link1Upper:
+        bl_link_3:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        br_Link2Left:
+        bl_mg90s_body_1_solid1:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        br_Link2Right:
+        bl_mg90s_body_1_solid1_1:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        br_Link3Left:
+        bl_mg90s_top_1_solid2:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        br_Link3Right:
+        bl_mg90s_top_1_solid2_1:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        bl_mg995r:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        bl_mg995r_axel:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        bl_mg996r_seat:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        bl_mg996r_seat_pin:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        bl_small_servo_seat:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        br_claw_tip:
           Alpha: 1
           Show Axes: false
           Show Trail: false
@@ -145,37 +147,67 @@ Visualization Manager:
           Show Axes: false
           Show Trail: false
           Value: true
-        fl_EndEffector:
+        br_link_1:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        fl_Link1Lower:
+        br_link_2:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        fl_Link1Upper:
+        br_link_3:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        fl_Link2Left:
+        br_mg90s_body_1_solid1:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        fl_Link2Right:
+        br_mg90s_body_1_solid1_1:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        fl_Link3Left:
+        br_mg90s_top_1_solid2:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        fl_Link3Right:
+        br_mg90s_top_1_solid2_1:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        br_mg995r:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        br_mg995r_axel:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        br_mg996r_seat:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        br_mg996r_seat_pin:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        br_small_servo_seat:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fl_claw_tip:
           Alpha: 1
           Show Axes: false
           Show Trail: false
@@ -185,42 +217,132 @@ Visualization Manager:
           Show Axes: false
           Show Trail: false
           Value: true
-        fr_EndEffector:
+        fl_link_1:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        fr_Link1Lower:
+        fl_link_2:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        fr_Link1Upper:
+        fl_link_3:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        fr_Link2Left:
+        fl_mg90s_body_1_solid1:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        fr_Link2Right:
+        fl_mg90s_body_1_solid1_1:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        fr_Link3Left:
+        fl_mg90s_top_1_solid2:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
-        fr_Link3Right:
+        fl_mg90s_top_1_solid2_1:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fl_mg995r:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fl_mg995r_axel:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fl_mg996r_seat:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fl_mg996r_seat_pin:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fl_small_servo_seat:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fr_claw_tip:
           Alpha: 1
           Show Axes: false
           Show Trail: false
           Value: true
         fr_end_effector:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fr_link_1:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fr_link_2:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fr_link_3:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fr_mg90s_body_1_solid1:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fr_mg90s_body_1_solid1_1:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fr_mg90s_top_1_solid2:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fr_mg90s_top_1_solid2_1:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fr_mg995r:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fr_mg995r_axel:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fr_mg996r_seat:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fr_mg996r_seat_pin:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        fr_small_servo_seat:
           Alpha: 1
           Show Axes: false
           Show Trail: false
@@ -246,69 +368,117 @@ Visualization Manager:
           Value: true
         base_link:
           Value: true
-        bl_EndEffector:
-          Value: true
-        bl_Link1Lower:
-          Value: true
-        bl_Link1Upper:
-          Value: true
-        bl_Link2Left:
-          Value: true
-        bl_Link2Right:
-          Value: true
-        bl_Link3Left:
-          Value: true
-        bl_Link3Right:
+        bl_claw_tip:
           Value: true
         bl_end_effector:
           Value: true
-        br_EndEffector:
+        bl_link_1:
           Value: true
-        br_Link1Lower:
+        bl_link_2:
           Value: true
-        br_Link1Upper:
+        bl_link_3:
           Value: true
-        br_Link2Left:
+        bl_mg90s_body_1_solid1:
           Value: true
-        br_Link2Right:
+        bl_mg90s_body_1_solid1_1:
           Value: true
-        br_Link3Left:
+        bl_mg90s_top_1_solid2:
           Value: true
-        br_Link3Right:
+        bl_mg90s_top_1_solid2_1:
+          Value: true
+        bl_mg995r:
+          Value: true
+        bl_mg995r_axel:
+          Value: true
+        bl_mg996r_seat:
+          Value: true
+        bl_mg996r_seat_pin:
+          Value: true
+        bl_small_servo_seat:
+          Value: true
+        br_claw_tip:
           Value: true
         br_end_effector:
           Value: true
-        fl_EndEffector:
+        br_link_1:
           Value: true
-        fl_Link1Lower:
+        br_link_2:
           Value: true
-        fl_Link1Upper:
+        br_link_3:
           Value: true
-        fl_Link2Left:
+        br_mg90s_body_1_solid1:
           Value: true
-        fl_Link2Right:
+        br_mg90s_body_1_solid1_1:
           Value: true
-        fl_Link3Left:
+        br_mg90s_top_1_solid2:
           Value: true
-        fl_Link3Right:
+        br_mg90s_top_1_solid2_1:
+          Value: true
+        br_mg995r:
+          Value: true
+        br_mg995r_axel:
+          Value: true
+        br_mg996r_seat:
+          Value: true
+        br_mg996r_seat_pin:
+          Value: true
+        br_small_servo_seat:
+          Value: true
+        fl_claw_tip:
           Value: true
         fl_end_effector:
           Value: true
-        fr_EndEffector:
+        fl_link_1:
           Value: true
-        fr_Link1Lower:
+        fl_link_2:
           Value: true
-        fr_Link1Upper:
+        fl_link_3:
           Value: true
-        fr_Link2Left:
+        fl_mg90s_body_1_solid1:
           Value: true
-        fr_Link2Right:
+        fl_mg90s_body_1_solid1_1:
           Value: true
-        fr_Link3Left:
+        fl_mg90s_top_1_solid2:
           Value: true
-        fr_Link3Right:
+        fl_mg90s_top_1_solid2_1:
+          Value: true
+        fl_mg995r:
+          Value: true
+        fl_mg995r_axel:
+          Value: true
+        fl_mg996r_seat:
+          Value: true
+        fl_mg996r_seat_pin:
+          Value: true
+        fl_small_servo_seat:
+          Value: true
+        fr_claw_tip:
           Value: true
         fr_end_effector:
+          Value: true
+        fr_link_1:
+          Value: true
+        fr_link_2:
+          Value: true
+        fr_link_3:
+          Value: true
+        fr_mg90s_body_1_solid1:
+          Value: true
+        fr_mg90s_body_1_solid1_1:
+          Value: true
+        fr_mg90s_top_1_solid2:
+          Value: true
+        fr_mg90s_top_1_solid2_1:
+          Value: true
+        fr_mg995r:
+          Value: true
+        fr_mg995r_axel:
+          Value: true
+        fr_mg996r_seat:
+          Value: true
+        fr_mg996r_seat_pin:
+          Value: true
+        fr_small_servo_seat:
           Value: true
       Marker Scale: 0.10000000149011612
       Name: TF
@@ -320,6 +490,74 @@ Visualization Manager:
           BaseLowerPlate:
             BaseUpperPlate:
               {}
+            bl_mg90s_body_1_solid1:
+              bl_small_servo_seat:
+                bl_link_1:
+                  bl_mg90s_top_1_solid2_1:
+                    {}
+                  bl_mg995r:
+                    bl_mg995r_axel:
+                      {}
+                    bl_mg996r_seat:
+                      bl_mg996r_seat_pin:
+                        bl_link_2:
+                          bl_mg90s_body_1_solid1_1:
+                            bl_mg90s_top_1_solid2:
+                              bl_link_3:
+                                bl_claw_tip:
+                                  bl_end_effector:
+                                    {}
+            br_mg90s_body_1_solid1:
+              br_small_servo_seat:
+                br_link_1:
+                  br_mg90s_top_1_solid2_1:
+                    {}
+                  br_mg995r:
+                    br_mg995r_axel:
+                      {}
+                    br_mg996r_seat:
+                      br_mg996r_seat_pin:
+                        br_link_2:
+                          br_mg90s_body_1_solid1_1:
+                            br_mg90s_top_1_solid2:
+                              br_link_3:
+                                br_claw_tip:
+                                  br_end_effector:
+                                    {}
+            fl_mg90s_body_1_solid1:
+              fl_small_servo_seat:
+                fl_link_1:
+                  fl_mg90s_top_1_solid2_1:
+                    {}
+                  fl_mg995r:
+                    fl_mg995r_axel:
+                      {}
+                    fl_mg996r_seat:
+                      fl_mg996r_seat_pin:
+                        fl_link_2:
+                          fl_mg90s_body_1_solid1_1:
+                            fl_mg90s_top_1_solid2:
+                              fl_link_3:
+                                fl_claw_tip:
+                                  fl_end_effector:
+                                    {}
+            fr_mg90s_body_1_solid1:
+              fr_small_servo_seat:
+                fr_link_1:
+                  fr_mg90s_top_1_solid2_1:
+                    {}
+                  fr_mg995r:
+                    fr_mg995r_axel:
+                      {}
+                    fr_mg996r_seat:
+                      fr_mg996r_seat_pin:
+                        fr_link_2:
+                          fr_mg90s_body_1_solid1_1:
+                            fr_mg90s_top_1_solid2:
+                              fr_link_3:
+                                fr_claw_tip:
+                                  fr_end_effector:
+                                    {}
       Update Interval: 0
       Value: true
     - Class: rviz_default_plugins/MarkerArray
@@ -362,7 +600,7 @@ Visualization Manager:
   Views:
     Current:
       Class: rviz_default_plugins/Orbit
-      Distance: 1.6550748348236084
+      Distance: 0.7087813019752502
       Enable Stereo Rendering:
         Stereo Eye Separation: 0.05999999865889549
         Stereo Focal Distance: 1
@@ -388,9 +626,9 @@ Window Geometry:
   Height: 699
   Hide Left Dock: false
   Hide Right Dock: false
-  QMainWindow State: 000000ff00000000fd0000000100000000000001c90000025dfc0200000002fb000000100044006900730070006c006100790073010000003f0000014d000000cc00fffffffb0000000a0056006900650077007301000001920000010a000000a900ffffff000003870000025d00000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000
+  QMainWindow State: 000000ff00000000fd0000000100000000000001c900000265fc0200000002fb000000100044006900730070006c006100790073010000003b00000151000000c700fffffffb0000000a0056006900650077007301000001920000010e000000a000ffffff000003870000026500000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000
   Views:
     collapsed: false
   Width: 1366
-  X: 0
-  Y: 32
+  X: -32
+  Y: 0
