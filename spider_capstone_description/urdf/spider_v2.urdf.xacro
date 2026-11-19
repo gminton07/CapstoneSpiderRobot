@@ -48,6 +48,12 @@
                   <material name="blue"/>
                   <origin xyz="-0.0795 0.0877 0.021" rpy="${pi} 0 0"/>
           </visual>
+          <collision>
+            <geometry>
+              <mesh filename="${mesh_dir}/BaseLowerPlate.stl" scale="${scale3}"/>
+              <origin xyz="-0.0795 0.0877 0.021" rpy="${pi} 0 0"/>
+            </geometry>
+          </collision>
   </link>
 
   <joint name="BaseLowerPlate_to_BaseUpperPlate" type="fixed">
