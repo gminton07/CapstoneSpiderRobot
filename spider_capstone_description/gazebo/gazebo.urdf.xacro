@@ -1,12 +1,13 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="https://www.ros.org/wiki/xacro">
-  <gazebo>
-    <plugin filename="libgz_ros2_control-system.so" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
-      <parameters>$(find spider_capstone_bringup)/config/spider_capstone_controllers.yaml</parameters>
-      <ros>
-        <namespace>/spider</namespace>
-        <remapping>/robot_description:=/spider/robot_description</remapping>
-      </ros>
-    </plugin>
-  </gazebo>
+  <xacro:macro name="gazebo" params="robot_ns">
+    <gazebo>
+      <plugin filename="libgz_ros2_control-system.so" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+        <parameters>$(find spider_capstone_bringup)/config/spider_capstone_controllers.yaml</parameters>
+        <ros>
+          <namespace>${robot_ns}</namespace>
+        </ros>
+      </plugin>
+    </gazebo>
+  </xacro:macro>
 </robot>
