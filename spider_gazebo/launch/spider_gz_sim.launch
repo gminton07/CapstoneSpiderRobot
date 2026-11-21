@@ -38,7 +38,7 @@
     <arg name="model" value="$(var model)"/>
     <arg name="use_mock_hardware" value="$(var use_mock_hardware)"/>
 
-    <arg name="y" value="3.0"/>
+    <arg name="y" value="0.0"/>
     <arg name="z" value="3.0"/>
   </include>
 
