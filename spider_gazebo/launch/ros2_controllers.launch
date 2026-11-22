@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <launch>
-  <!-- ARGS -->
-  <arg name="robot_ns" default="/spider"/>
+  <!--  Arguments  -->
+  <arg name="robot_ns" default="spider"/>
   <let name="param_file" value="$(find-pkg-share spider_capstone_bringup)/config/spider_capstone_controllers.yaml"/>
   
   <!-- Start the controllers -->

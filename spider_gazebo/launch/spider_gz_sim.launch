@@ -41,4 +41,9 @@
     <arg name="z" value="3.0"/>
   </include>
 
+  <!-- Load ros2_control controllers -->
+  <include file="$(var spider_gazebo_share)/launch/ros2_controllers.launch">
+    <arg name="robot_ns" value="Larry"/>
+  </include>
+
 </launch>
