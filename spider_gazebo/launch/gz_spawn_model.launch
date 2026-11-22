@@ -15,26 +15,20 @@
   <arg name="pitch" default="0.0"/>
   <arg name="yaw" default="0.0"/>
 
-  <let name="topic" value="$(var entity_name)/robot_description"/>
+  <let name="robot_ns" value="/$(var entity_name)"/>
+  <let name="topic" value="$(var robot_ns)/robot_description"/>
 
 
   <!-- NODES -->
   <node pkg="robot_state_publisher"
     exec="robot_state_publisher"
-    namespace="$(var entity_name)">
+    namespace="$(var robot_ns)"
     <param
       name="robot_description"
-      value="$(command 'xacro $(var model) use_mock_hardware:=$(var use_mock_hardware)')"/>
+      value="$(command 'xacro $(var model) use_mock_hardware:=$(var use_mock_hardware) robot_ns:=$(var robot_ns)')"/>
   </node>
 
-  <!--
-  <node
-    pkg="joint_state_publisher_gui"
-    exec="joint_state_publisher_gui"
-    namespace="$(var entity_name)"
-    output="screen"/>
-  -->
-
+  <!--  Spawn model  -->
   <include file="$(find-pkg-share ros_gz_sim)/launch/gz_spawn_model.launch.py">
     <arg name="world" value="$(var world)"/>
     <arg name="topic" value="$(var topic)"/>
@@ -47,4 +41,13 @@
     <arg name="P" value="$(var pitch)"/>
     <arg name="Y" value="$(var yaw)"/>
   </include>
+  
+  <!--  Load controllers  -->
+  <include
+    file="$(find-pkg-share spider_gazebo)/launch/ros2_controllers/launch"
+  >
+    <arg name="robot_ns" value="$(var robot_ns)"/>
+    <arg name="param_file" value="$(find-pkg-share spider_capstone_bringup)/config/spider_capstone_controllers.yaml"/>
+  </include>
+
 </launch>

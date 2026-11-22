@@ -23,26 +23,22 @@
   <node
     pkg="rviz2"
     exec="rviz2"
-    args="-d $(var rviz_config_path)"/>
+    args="-d $(var rviz_config_path)"
+  />
 
   <!-- Load GZ GUI -->
   <include file="$(var spider_gazebo_share)/launch/gz_sim.launch">
     <arg name="world" value="$(var world)"/>
   </include>
 
-  <!-- Spawn URDF model into GZ -->
+  <!-- Spawn URDF model into GZ & Load Controllers-->
   <include file="$(var spider_gazebo_share)/launch/gz_spawn_model.launch">
     <arg name="world" value="empty"/>
     <arg name="entity_name" value="spider"/>
-  <!--<arg name="model" value="$(var spider_gazebo_share)/urdf/robot.urdf.xacro"/>-->
     <arg name="model" value="$(var model)"/>
     <arg name="use_mock_hardware" value="$(var use_mock_hardware)"/>
-
     <arg name="y" value="0.0"/>
     <arg name="z" value="3.0"/>
   </include>
-
-  <!-- Load ros2_control controllers -->
-  <include file="$(var spider_gazebo_share)/launch/ros2_controllers.launch"/>
 
 </launch>
