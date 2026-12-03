@@ -1,18 +1,28 @@
-from os.path import join
 from glob import glob
 from setuptools import find_packages, setup
+import os
 
 package_name = 'spider_gazebo'
-share_directory = join('share', package_name)
+share_directory = os.path.join('share', package_name)
 
 data_files = [
     ('share/ament_index/resource_index/packages', ['resource/' + package_name]),
     (share_directory, ['package.xml']),
-    (join(share_directory, 'meshes'), glob('meshes/*.stl')),
-    (join(share_directory, 'urdf'), glob('urdf/*.urdf.xacro')),
-    (join(share_directory, 'launch'), glob('launch/*')),
-    (join(share_directory, 'config'), glob('config/*')),
+    (os.path.join(share_directory, 'config'), glob('config/*')),
+    (os.path.join(share_directory, 'launch'), glob('launch/*')),
+    (os.path.join(share_directory, 'urdf'), glob('urdf/*.urdf.xacro')),
 ]
+
+# Recursively install models/textures
+for root, dirs, files in os.walk('models'):
+    if files:
+        install_dir = os.path.join(
+            'share', package_name, root
+        )
+        data_files.append((
+            install_dir,
+            [os.path.join(root, f) for f in files]
+        ))
 
 setup(
     name=package_name,
