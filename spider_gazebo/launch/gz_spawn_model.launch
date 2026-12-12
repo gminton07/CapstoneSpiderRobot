@@ -43,7 +43,7 @@
   
   <!--  Load controllers  -->
   <include
-    file="$(find-pkg-share spider_gazebo)/launch/ros2_controllers/launch"
+    file="$(find-pkg-share spider_gazebo)/launch/ros2_controllers.launch"
   >
     <arg name="robot_ns" value="$(var robot_ns)"/>
     <arg name="param_file" value="$(find-pkg-share spider_capstone_bringup)/config/spider_capstone_controllers.yaml"/>

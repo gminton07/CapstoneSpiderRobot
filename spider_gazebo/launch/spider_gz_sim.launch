@@ -10,7 +10,7 @@
   <arg name="rviz_config_path" 
     default="$(find-pkg-share spider_capstone_description)/rviz/STL_path_marker.rviz"/>
 
-  <arg name="world" default="empty.sdf" description="Path to the SDF world file"/>
+  <arg name="world" default="$(var spider_gazebo_share)/worlds/floor.sdf" description="Path to the SDF world file"/>
 
 
   <!-- ROS2 NODES -->
@@ -39,11 +39,6 @@
     <arg name="use_mock_hardware" value="$(var use_mock_hardware)"/>
     <arg name="y" value="0.0"/>
     <arg name="z" value="3.0"/>
-  </include>
-
-  <!-- Load ros2_control controllers -->
-  <include file="$(var spider_gazebo_share)/launch/ros2_controllers.launch">
-    <arg name="robot_ns" value="Larry"/>
   </include>
 
 </launch>

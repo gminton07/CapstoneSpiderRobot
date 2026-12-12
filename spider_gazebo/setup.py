@@ -11,6 +11,8 @@ data_files = [
     (os.path.join(share_directory, 'config'), glob('config/*')),
     (os.path.join(share_directory, 'launch'), glob('launch/*')),
     (os.path.join(share_directory, 'urdf'), glob('urdf/*.urdf.xacro')),
+    (os.path.join(share_directory, 'worlds'), glob('worlds/*.sdf')),
+
 ]
 
 # Recursively install models/textures
@@ -31,9 +33,9 @@ setup(
     data_files = data_files,
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='rosuser',
-    maintainer_email='rosuser@todo.todo',
-    description='TODO: Package description',
+    maintainer='Gabriel Minton',
+    maintainer_email='gminton07@gmail.com',
+    description='Gazebo simulations for the spider robot',
     license='TODO: License declaration',
     extras_require={
         'test': [
