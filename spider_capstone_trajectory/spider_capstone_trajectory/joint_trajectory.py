@@ -12,19 +12,25 @@
 # 
 
 # packages to make it work
-import rclpy
-from rclpy.node import Node
 from rclpy.duration import Duration
+from rclpy.node import Node
+from rclpy.parameter import Parameter
 from rclpy.qos import QoSProfile, DurabilityPolicy, ReliabilityPolicy
-from trajectory_msgs.msg import JointTrajectory, JointTrajectoryPoint
 from std_msgs.msg import String
+from trajectory_msgs.msg import JointTrajectory, JointTrajectoryPoint
+import rclpy
 
 from math import pi
 import kdl_wrapper as kdl
 
 class JointTrajectoryPublisher(Node): # nodes are class objects, what defines it
     def __init__(self): # when create class, automatically runs on class creation
-        super().__init__('joint_trajectory_publisher')
+        super().__init__(
+            'joint_trajectory_publisher',
+            parameter_overrides=[
+                Parameter('use_sim_time', value=True)
+            ]
+         )
 
         # Create Subscriptions
         qos_profile = QoSProfile( #for getting xml string (robot description, recall from robotics class we used it for part 1)
@@ -34,7 +40,7 @@ class JointTrajectoryPublisher(Node): # nodes are class objects, what defines it
         )
         self.subscription_ = self.create_subscription( # sets up messaging
             String,                                    # message type
-            '/robot_description',                      # topic name
+            '/spider/robot_description',                      # topic name
             self.urdf_callback,                        # function to run when you recieve message
             qos_profile                                # just runs (ignore but still needed)
         )
@@ -42,19 +48,19 @@ class JointTrajectoryPublisher(Node): # nodes are class objects, what defines it
         # Create Publishers
         publisher1_ = self.create_publisher(
             JointTrajectory,                                    #msg type
-            '/joint_trajectory_controller_1/joint_trajectory',  #topic name
+            '/spider/joint_trajectory_controller_1/joint_trajectory',  #topic name
             10)                                                 #depth (qos depth related thingy)
         publisher2_ = self.create_publisher(
             JointTrajectory, 
-            '/joint_trajectory_controller_2/joint_trajectory', 
+            '/spider/joint_trajectory_controller_2/joint_trajectory', 
             10)
         publisher3_ = self.create_publisher(
             JointTrajectory, 
-            '/joint_trajectory_controller_3/joint_trajectory', 
+            '/spider/joint_trajectory_controller_3/joint_trajectory', 
             10)
         publisher4_ = self.create_publisher(
             JointTrajectory, 
-            '/joint_trajectory_controller_4/joint_trajectory', 
+            '/spider/joint_trajectory_controller_4/joint_trajectory', 
             10)
         self.jtc_publishers = {1: publisher1_, # for each leg, compiled here into neat dictionary
                                2: publisher2_, # these were declared above, 

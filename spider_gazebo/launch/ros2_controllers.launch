@@ -1,12 +1,56 @@
 <?xml version="1.0"?>
 <launch>
+  <!--  Arguments  -->
+  <arg name="robot_ns" default="spider"/>
   <let name="param_file" value="$(find-pkg-share spider_capstone_bringup)/config/spider_capstone_controllers.yaml"/>
+  
   <!-- Start the controllers -->
   <node
     pkg="controller_manager"
     exec="spawner"
+    namespace="$(var robot_ns)"
     args=" \
       joint_state_broadcaster \
+      --controller-manager /spider/controller_manager \
+      --controller-manager-timeout 10 \
+      --param-file $(var param_file)"
+  />
+
+  <node
+    pkg="controller_manager"
+    exec="spawner"
+    namespace="$(var robot_ns)"
+    args="joint_trajectory_controller_1 \
+      --controller-manager /spider/controller_manager \
+      --controller-manager-timeout 10 \
+      --param-file $(var param_file)"
+  />
+
+  <node
+    pkg="controller_manager"
+    exec="spawner"
+    namespace="$(var robot_ns)"
+    args="joint_trajectory_controller_2 \
+      --controller-manager /spider/controller_manager \
+      --controller-manager-timeout 10 \
+      --param-file $(var param_file)"
+  />
+
+  <node
+    pkg="controller_manager"
+    exec="spawner"
+    namespace="$(var robot_ns)"
+    args="joint_trajectory_controller_3 \
+      --controller-manager /spider/controller_manager \
+      --controller-manager-timeout 10 \
+      --param-file $(var param_file)"
+  />
+
+  <node
+    pkg="controller_manager"
+    exec="spawner"
+    namespace="$(var robot_ns)"
+    args="joint_trajectory_controller_4 \
       --controller-manager /spider/controller_manager \
       --controller-manager-timeout 10 \
       --param-file $(var param_file)"
